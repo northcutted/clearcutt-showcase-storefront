@@ -2,7 +2,7 @@
 apiVersion: factory.clearcutt.dev/v1alpha1
 kind: Lock
 generator: clearcutt-factory v0.4.1
-contentDigest: sha256:ab7ea3f4d703953af2ee7475705eef938280bdfe79bc5fbb9dd0585520b3d515
+contentDigest: sha256:9741ce3583e8ccd90bf6ef81d9c2c354638c7e642670e5ed131f45195bb014b5
 inputsDigest: sha256:a51181392847008140cc6cffc782c504125cc4fb0e2b2744d5d48a55b2d7c0ac
 sourceDateEpoch: 1795910400
 profile:
@@ -20,7 +20,7 @@ builder:
     digest: sha256:f451ed0bb366a673c00f8c785c525714aee443096c7e2376b7b98aa0b74c88d7
 base:
   ref: ghcr.io/northcutted/clearcutt-showcase/platform/run-node:24
-  digest: sha256:2003398a71e6d00ef0e8bbba19f3b062389c931b31ed8a13291fcf1fe8e97436
+  digest: sha256:37d9529be8703a538a1755c91e4cb6cca98e6c8d08e20f6480bb837730a0066d
 app:
   stack: node
   stackDigest: sha256:7de47059368b132e5efdc841cbab9a925505d8574f4b4deab14d329b09d9fcb2
@@ -31,5 +31,5 @@ app:
     ref: ghcr.io/northcutted/clearcutt-showcase/platform/build-node:24@sha256:de7723cc8d3f202f0cfbc334b0daf7c7822be5a5b624d8b4b1a13e8bf5d0ba4a
     digest: sha256:de7723cc8d3f202f0cfbc334b0daf7c7822be5a5b624d8b4b1a13e8bf5d0ba4a
   runPlatforms:
-    linux/amd64: sha256:28a17e6ef69bf82d3bd5f66e930429c887208e9b726227aa5a5ab2337979ed73
-    linux/arm64: sha256:21b0d60c988f2e6dfa676b4a745c4c95bf05ed8ce82bf91c2ba3c52e2774880c
+    linux/amd64: sha256:87a5d42275105dd8557c5726954a5d5042bacb836e0c6ad85acd58c3283a893d
+    linux/arm64: sha256:e6bfeef25224ac4c94b82c30eeb5d281972d3acd30ab8a91ad90541c620a49fe
