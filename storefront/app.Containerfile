@@ -19,7 +19,7 @@
 ARG TARGETARCH
 
 # ---- build: stack node ----
-FROM ghcr.io/northcutted/clearcutt-showcase/platform/build-node:24@sha256:de7723cc8d3f202f0cfbc334b0daf7c7822be5a5b624d8b4b1a13e8bf5d0ba4a AS build
+FROM ghcr.io/northcutted/clearcutt-showcase/platform/build-node:24@sha256:bd5f02b8c5255c6fa41e54be24cea07cccecdf837736a9a2ff6d666167ff1fdb AS build
 # never shipped; root so the steps can write /out, /src, and the caches
 USER 0
 ARG TARGETOS TARGETARCH SOURCE_DATE_EPOCH
