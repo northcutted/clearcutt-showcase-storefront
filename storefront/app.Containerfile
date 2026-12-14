@@ -12,14 +12,14 @@
 # from a context staged with `clearcutt-factory render --context-dir`, where
 # $ANNOTATIONS (comma-separated) records the base for `clearcutt-factory rebase`:
 #   annotation-manifest[linux/amd64].org.opencontainers.image.base.name=ghcr.io/northcutted/clearcutt-showcase/platform/run-node:24
-#   annotation-manifest[linux/amd64].org.opencontainers.image.base.digest=sha256:c3dd47314463d9307fa0b1d3abe0421b891b4e78f48cbd1bfcec782e1be12cd7
+#   annotation-manifest[linux/amd64].org.opencontainers.image.base.digest=sha256:39e89b270b977ddd0391599cbae9620e12fa29a1634e9d3cc183705c73dd781a
 #   annotation-manifest[linux/arm64].org.opencontainers.image.base.name=ghcr.io/northcutted/clearcutt-showcase/platform/run-node:24
-#   annotation-manifest[linux/arm64].org.opencontainers.image.base.digest=sha256:1199e0bdec9b85d1a0188e4a37fb405123c74b7d3399e6974ac53bf4473f83b7
+#   annotation-manifest[linux/arm64].org.opencontainers.image.base.digest=sha256:0b37b3456fbb80c59223be9366cd1a66359258e051337a54efb957e681c04190
 
 ARG TARGETARCH
 
 # ---- build: stack node ----
-FROM ghcr.io/northcutted/clearcutt-showcase/platform/build-node:24@sha256:bd5f02b8c5255c6fa41e54be24cea07cccecdf837736a9a2ff6d666167ff1fdb AS build
+FROM ghcr.io/northcutted/clearcutt-showcase/platform/build-node:24@sha256:9992a9f05093afced6d2bd3a7a6ddba5e4f029d045928d45d367ba15a712e8cb AS build
 # never shipped; root so the steps can write /out, /src, and the caches
 USER 0
 ARG TARGETOS TARGETARCH SOURCE_DATE_EPOCH
@@ -49,7 +49,7 @@ cp -R dist node_modules package.json /out/
 FACTORY_EOF
 
 # ---- app ----
-FROM ghcr.io/northcutted/clearcutt-showcase/platform/run-node:24@sha256:007ea1df7452943d8c4ec70fb81df947f972e7915679321638aa64c75ec8834f
+FROM ghcr.io/northcutted/clearcutt-showcase/platform/run-node:24@sha256:87c655a0b5e4e17e2163cfbb7ff8cd7848bbe64394e68c67d994d3da29b93b3b
 COPY --link --from=build /out/ /app/
 ENV NODE_ENV="production"
 ENV PORT="8080"
