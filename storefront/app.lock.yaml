@@ -2,8 +2,8 @@
 apiVersion: factory.clearcutt.dev/v1alpha1
 kind: Lock
 generator: clearcutt-factory v0.4.1
-contentDigest: sha256:aebe009b90058d46064c496a8bb20abd1585f8006fa459602cc0647f2673a825
-inputsDigest: sha256:41c6febe346254e12c6d0dbae1bedf0973d26ce38845569b85bbe647c862d672
+contentDigest: sha256:dee4d406e168179d2c151e9c90cae0c88bb21984e2040a6874bbd7be79fdd2e9
+inputsDigest: sha256:d556ddbb586139d652b6e7a65df7acd27ec731342f5ad9a0801f99ae16c5161f
 sourceDateEpoch: 1797724800
 profile:
   ref: ghcr.io/northcutted/clearcutt-showcase/factory/org:1
@@ -20,16 +20,16 @@ builder:
     digest: sha256:08fde33c72c0d405d41a7176291e445d12572ce9adc8fe494aa0be6e92f826a5
 base:
   ref: ghcr.io/northcutted/clearcutt-showcase/platform/run-node:24
-  digest: sha256:87c655a0b5e4e17e2163cfbb7ff8cd7848bbe64394e68c67d994d3da29b93b3b
+  digest: sha256:90baf800fc652a5df07ee3e7e172c290671122ffb1861b399ed44313552fc47a
 app:
   stack: node
-  stackDigest: sha256:8a248b24f32ef890524b9478c8ae673921a8f93728ad212d2f3d746d7cb8c0bd
+  stackDigest: sha256:5da83cb3d0a7a382368f592070c67b273cea95e2b6c2c16b4ec8b6237acc78b6
   stackArtifact:
     ref: ghcr.io/northcutted/clearcutt-showcase/stacks/node:1
-    digest: sha256:79c76a36d8bd939b40d99cdca2c131886a9cfea71fa8210f01bbee16de8407fc
+    digest: sha256:8f36ac0d9cf7193a6e4413b7a798fc7912b0c3667ab5f9cab62e2336b99fb7a6
   build:
-    ref: ghcr.io/northcutted/clearcutt-showcase/platform/build-node:24@sha256:9992a9f05093afced6d2bd3a7a6ddba5e4f029d045928d45d367ba15a712e8cb
-    digest: sha256:9992a9f05093afced6d2bd3a7a6ddba5e4f029d045928d45d367ba15a712e8cb
+    ref: ghcr.io/northcutted/clearcutt-showcase/platform/build-node:24@sha256:368588bc29810ad5ccf22d49d15ad7043087c77d527197dfff4f10378a80f26a
+    digest: sha256:368588bc29810ad5ccf22d49d15ad7043087c77d527197dfff4f10378a80f26a
   runPlatforms:
-    linux/amd64: sha256:39e89b270b977ddd0391599cbae9620e12fa29a1634e9d3cc183705c73dd781a
-    linux/arm64: sha256:0b37b3456fbb80c59223be9366cd1a66359258e051337a54efb957e681c04190
+    linux/amd64: sha256:0d523a6980173d502caf2cc3d44a17a4f9b086408da0dad6fcf079c024e7872e
+    linux/arm64: sha256:1ff55adc9c750de92865f7db7cd7f74f0c6d38ca62d394da59871cd361930167
